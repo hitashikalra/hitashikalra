@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="452" viewBox="0 0 940 452">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace;font-size:15px}
+.ln{opacity:0}
+@keyframes show{to{opacity:1}}
+@keyframes hide{to{opacity:0}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.l0{animation:show 0s 0.60s forwards}
+.c0{animation:type0 0.42s steps(6) 0.95s forwards}
+@keyframes type0{to{transform:translateX(54.0px)}}
+.k0{opacity:0;animation:show 0s 0.60s forwards,mv0 0.42s steps(6) 0.95s forwards,hide 0s 1.62s forwards}
+@keyframes mv0{to{transform:translateX(54.0px)}}
+.l1{animation:show 0s 1.72s forwards}
+.l2{animation:show 0s 2.09s forwards}
+.c2{animation:type2 1.05s steps(15) 2.44s forwards}
+@keyframes type2{to{transform:translateX(135.0px)}}
+.k2{opacity:0;animation:show 0s 2.09s forwards,mv2 1.05s steps(15) 2.44s forwards,hide 0s 3.74s forwards}
+@keyframes mv2{to{transform:translateX(135.0px)}}
+.l3{animation:show 0s 3.84s forwards}
+.l4{animation:show 0s 4.21s forwards}
+.c4{animation:type4 1.40s steps(20) 4.56s forwards}
+@keyframes type4{to{transform:translateX(180.0px)}}
+.k4{opacity:0;animation:show 0s 4.21s forwards,mv4 1.40s steps(20) 4.56s forwards,hide 0s 6.21s forwards}
+@keyframes mv4{to{transform:translateX(180.0px)}}
+.l5{animation:show 0s 6.31s forwards}
+.l6{animation:show 0s 6.43s forwards}
+.l7{animation:show 0s 6.55s forwards}
+.l8{animation:show 0s 6.92s forwards}
+.c8{animation:type8 0.84s steps(12) 7.27s forwards}
+@keyframes type8{to{transform:translateX(108.0px)}}
+.k8{opacity:0;animation:show 0s 6.92s forwards,mv8 0.84s steps(12) 7.27s forwards,hide 0s 8.36s forwards}
+@keyframes mv8{to{transform:translateX(108.0px)}}
+.l9{animation:show 0s 8.46s forwards}
+.l10{animation:show 0s 8.58s forwards}
+.l11{animation:show 0s 8.95s forwards}
+.c11{animation:type11 1.19s steps(17) 9.30s forwards}
+@keyframes type11{to{transform:translateX(153.0px)}}
+.k11{opacity:0;animation:show 0s 8.95s forwards,mv11 1.19s steps(17) 9.30s forwards,hide 0s 10.74s forwards}
+@keyframes mv11{to{transform:translateX(153.0px)}}
+.l12{animation:show 0s 10.84s forwards}
+.l13{animation:show 0s 11.21s forwards}
+.k13{opacity:0;animation:show 0s 11.21s forwards,blink 1s steps(1) 11.21s infinite}
+</style>
+<rect x="1" y="1" width="938" height="450" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M1 13a12 12 0 0 1 12-12h914a12 12 0 0 1 12 12v24H1z" fill="#161B22"/>
+<line x1="1" y1="37" x2="939" y2="37" stroke="#30363D"/>
+<circle cx="24" cy="19" r="6" fill="#FF5F57"/><circle cx="44" cy="19" r="6" fill="#FEBC2E"/><circle cx="64" cy="19" r="6" fill="#28C840"/>
+<text x="470.0" y="24" text-anchor="middle" fill="#8B949E" style="font-size:13px">hitashi · zsh</text>
+<text class="ln l0" x="28" y="78" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#C9D1D9">whoami</tspan></text>
+<rect class="cv c0" x="189.0" y="60" width="66.0" height="24" fill="#0D1117"/>
+<rect class="cur k0" x="190.0" y="63" width="9" height="19" fill="#C9D1D9"/>
+<text class="ln l1" x="28" y="104" xml:space="preserve"><tspan fill="#C9D1D9">hitashi kalra. cs at drexel, graduating june 2027.</tspan></text>
+<text class="ln l2" x="28" y="130" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#C9D1D9">cat mission.txt</tspan></text>
+<rect class="cv c2" x="189.0" y="112" width="147.0" height="24" fill="#0D1117"/>
+<rect class="cur k2" x="190.0" y="115" width="9" height="19" fill="#C9D1D9"/>
+<text class="ln l3" x="28" y="156" xml:space="preserve"><tspan fill="#C9D1D9">sit with one team. find the thing eating their week. build it away.</tspan></text>
+<text class="ln l4" x="28" y="182" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#C9D1D9">dirtybench --summary</tspan></text>
+<rect class="cv c4" x="189.0" y="164" width="192.0" height="24" fill="#0D1117"/>
+<rect class="cur k4" x="190.0" y="167" width="9" height="19" fill="#C9D1D9"/>
+<text class="ln l5" x="28" y="208" xml:space="preserve"><tspan fill="#8B949E">  clean warehouse  </tspan><tspan fill="#7EE787">████████████████████████████</tspan><tspan fill="#C9D1D9">  87.5 to 95% right</tspan></text>
+<text class="ln l6" x="28" y="234" xml:space="preserve"><tspan fill="#8B949E">  messy warehouse  </tspan><tspan fill="#FF7B72">▏</tspan><tspan fill="#C9D1D9">                             0.9% right</tspan></text>
+<text class="ln l7" x="28" y="260" xml:space="preserve"><tspan fill="#8B949E">  most agents gave no warning they were wrong.</tspan></text>
+<text class="ln l8" x="28" y="286" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#C9D1D9">ls ~/shipped</tspan></text>
+<rect class="cv c8" x="189.0" y="268" width="120.0" height="24" fill="#0D1117"/>
+<rect class="cur k8" x="190.0" y="271" width="9" height="19" fill="#C9D1D9"/>
+<text class="ln l9" x="28" y="312" xml:space="preserve"><tspan fill="#79C0FF">tokenscope  triage  clause  mini-jit-kernel-fusion  paged-flash-attention</tspan></text>
+<text class="ln l10" x="28" y="338" xml:space="preserve"><tspan fill="#79C0FF">tiled-cuda-gemm  finnish-learning-analytics  art-history-warehouse</tspan></text>
+<text class="ln l11" x="28" y="364" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan><tspan fill="#C9D1D9">echo $LOOKING_FOR</tspan></text>
+<rect class="cv c11" x="189.0" y="346" width="165.0" height="24" fill="#0D1117"/>
+<rect class="cur k11" x="190.0" y="349" width="9" height="19" fill="#C9D1D9"/>
+<text class="ln l12" x="28" y="390" xml:space="preserve"><tspan fill="#E3B341">forward deployed / ai / software / data engineering roles, 2027</tspan></text>
+<text class="ln l13" x="28" y="416" xml:space="preserve"><tspan fill="#7EE787">hitashi@drexel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#79C0FF">~</tspan><tspan fill="#C9D1D9">$ </tspan></text>
+<rect class="cur blink k13" x="190.0" y="401" width="9" height="19" fill="#C9D1D9"/>
+</svg>
