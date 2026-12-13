@@ -18,6 +18,6 @@
   <rect class="bar late" x="200" y="122" width="6" height="22" rx="3" fill="#E5534B"/>
   <text class="m" x="672" y="139" font-size="15" fill="#E5534B">0.9%</text>
   <g class="oops"><rect x="200" y="154" width="290" height="34" rx="18" fill="#2A221C"/>
-  <text class="t" x="345" y="176" font-size="14" font-weight="700" fill="#FBF4E8" text-anchor="middle">…and most said nothing was wrong 🙃</text></g>
+  <text class="t" x="345" y="176" font-size="14" font-weight="700" fill="#FBF4E8" text-anchor="middle">and most said nothing was wrong</text></g>
   <text class="t" x="32" y="208" font-size="13" fill="#6E665A">a benchmark that hands AI agents a messy warehouse and watches what they do</text>
 </svg>

@@ -33,17 +33,16 @@
     </g>
     <rect width="1200" height="340" filter="url(#grain)" opacity=".5"/>
   </g>
-  <text class="wave t" x="56" y="168" font-size="64">👋</text>
-  <text class="t" x="160" y="172" font-size="72" font-weight="800" fill="#2A221C" letter-spacing="-2">hi, I'm Hitashi</text>
+  <text class="t" x="64" y="172" font-size="72" font-weight="800" fill="#2A221C" letter-spacing="-2">hi, I'm Hitashi</text>
   <g class="m" font-size="26" fill="#5B4B8A">
-    <text class="line l1" x="162" y="226">&gt; I build AI and data systems people use</text>
-    <text class="line l2" x="162" y="226">&gt; I catch AI agents being confidently wrong</text>
-    <text class="line l3" x="162" y="226">&gt; I write GPU kernels for fun, apparently</text>
-    <text class="line l4" x="162" y="226">&gt; hei! (that's Finnish for hi)</text>
+    <text class="line l1" x="66" y="226">&gt; I build AI and data systems people use</text>
+    <text class="line l2" x="66" y="226">&gt; I catch AI agents being confidently wrong</text>
+    <text class="line l3" x="66" y="226">&gt; I write GPU kernels for fun, apparently</text>
+    <text class="line l4" x="66" y="226">&gt; hei! (that's Finnish for hi)</text>
   </g>
-  <rect class="cursor" x="162" y="240" width="14" height="4" fill="#5B4B8A"/>
-  <g transform="translate(162 268) rotate(-2)">
+  <rect class="cursor" x="66" y="240" width="14" height="4" fill="#5B4B8A"/>
+  <g transform="translate(66 268) rotate(-2)">
     <rect width="420" height="40" rx="20" fill="#2A221C"/>
-    <text class="t" x="210" y="26" font-size="16" font-weight="700" fill="#FBF4E8" text-anchor="middle">✦ open to FDE · AI · SWE · data roles, 2027 ✦</text>
+    <text class="t" x="210" y="26" font-size="16" font-weight="700" fill="#FBF4E8" text-anchor="middle">open to FDE, AI, SWE and data roles in 2027</text>
   </g>
 </svg>

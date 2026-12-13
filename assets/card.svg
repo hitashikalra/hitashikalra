@@ -19,7 +19,7 @@
   <text class="m" x="44" y="58" font-size="14" fill="#C9B6F2" letter-spacing="3">PLAYER CARD · NO. 001</text>
   <text class="t" x="44" y="100" font-size="38" font-weight="800" fill="#fff">Hitashi Kalra</text>
   <text class="m" x="44" y="128" font-size="15" fill="#B8E3CF">class: data wizard / kernel goblin · level 5 (final year)</text>
-  <text class="m" x="776" y="58" font-size="14" fill="#F7DE8A" text-anchor="end">HP ∞  ✦ RARE</text>
+  <text class="m" x="776" y="58" font-size="14" fill="#F7DE8A" text-anchor="end">RARE</text>
 
   <g class="t" font-size="15" fill="#E8E4F5">
     <text x="44" y="178">AI and LLM systems</text>
@@ -34,7 +34,7 @@
     <rect x="260" y="302" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar b5" x="260" y="302" width="6" height="14" rx="3" fill="#FF7A6E"/>
   </g>
   <g class="m" font-size="13" fill="#9C96B8">
-    <text x="572" y="178">94</text><text x="572" y="212">97</text><text x="572" y="246">70 ↑</text><text x="572" y="280">7 / 7</text><text x="572" y="314">0</text>
+    <text x="572" y="178">94</text><text x="572" y="212">97</text><text x="572" y="246">70</text><text x="572" y="280">7 / 7</text><text x="572" y="314">0</text>
   </g>
 
   <g transform="translate(620 156)">
@@ -50,8 +50,8 @@
   </g>
 
   <line x1="44" y1="348" x2="776" y2="348" stroke="#2E2A44"/>
-  <text class="m" x="44" y="376" font-size="14" fill="#F7DE8A">⚡ special move:</text>
+  <text class="m" x="44" y="376" font-size="14" fill="#F7DE8A">special move:</text>
   <text class="t" x="180" y="376" font-size="15" fill="#fff">find the thing eating your team's week, build it away</text>
-  <text class="m" x="44" y="398" font-size="14" fill="#FF7A6E">☠ weakness:</text>
+  <text class="m" x="44" y="398" font-size="14" fill="#FF7A6E">weakness:</text>
   <text class="t" x="180" y="398" font-size="15" fill="#fff">a CSV with three different date formats</text>
 </svg>
