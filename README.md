@@ -8,8 +8,6 @@ $ cat mission.txt
 sit with one team. find the thing eating their week. build it away.
 ```
 
-<img src="assets/card.svg" width="100%" alt="Hitashi's player card"/>
-
 ## pick your path
 
 <details>
