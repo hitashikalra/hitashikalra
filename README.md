@@ -1,99 +1,105 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A06CD5&center=true&vCenter=true&width=680&lines=hi%2C+I'm+Hitashi+%F0%9F%91%8B;I+build+AI+and+data+systems+people+use;I+catch+AI+agents+being+confidently+wrong;hei!+(that's+Finnish+for+hi)" alt="typing intro" />
-
-</div>
+<a href="https://hitashikalra.github.io"><img src="assets/header.svg" width="100%" alt="hi, I'm Hitashi"/></a>
 
 ```console
-$ hitashi --version
-hitashi 5.0.0  (cs @ drexel, final year, ships june 2027)
+$ whoami
+hitashi kalra · cs @ drexel · final boss level: june 2027
 
-$ hitashi --help
-usage: give me a team with a problem eating its week. I'll build it away.
+$ cat mission.txt
+sit with one team. find the thing eating their week. build it away.
 ```
 
-## 📝 release notes · hitashi v5.0
+<img src="assets/card.svg" width="100%" alt="Hitashi's player card"/>
 
-**✨ new**
-- shipped [**tokenscope**](https://github.com/hitashikalra/tokenscope), a CLI that tells you why you hit your Claude Code limit at 3pm. try `npx tokenscope`
-- wrote **DirtyBench**, a benchmark that hands AI data agents a messy warehouse and watches what they do
-- started writing GPU kernels in CUDA and Triton, for fun, apparently
+## 🎮 choose your character
 
-**🐛 fixed**
-- legal team reading contract PDFs by hand → GPT-4 tool that pulled the terms out of 3,000+ *(InterDigital)*
-- migration that needed 3 hours of babysitting a day → under 15 minutes *(InterDigital)*
-- attorneys stuck doing 15 hours of QA a week → 3 *(Portnoff Law)*
-- contract search that kept pulling the wrong clause → RAG system, 35% more accurate *(JSW)*
+<details>
+<summary><b>🧑‍💼 I'm a recruiter</b> &nbsp;·&nbsp; <i>the 30-second version</i></summary>
+<br>
 
-**⚠️ known issues**
-- names side projects after her hometown in the Himalayas (see: Kangra Valley weather stream)
-- cannot leave a messy dataset alone
-- will reply in any of 7 languages. Finnish is the newest, so: hei!
+**Looking for:** my first full-time role in **forward deployed, AI, software or data engineering**, after June 2027.
 
-## 🎯 currently looking for
+**Where I've clocked in**
+- 🏢 **InterDigital** · GPT-4 tool that pulled the terms out of 3,000+ contract PDFs, plus Airflow pipelines for a 4.5M-record migration (3 hours of daily babysitting → under 15 minutes)
+- ⚖️ **Portnoff Law** · moved 2M+ legal records into PostgreSQL, cut attorney QA from 15 hours a week to 3
+- 🏭 **JSW** · RAG over 3,700+ contracts with Llama and Pinecone, 35% more accurate, 47% faster
+- 🧠 **Drexel STAR Scholar** · ML research on 1,500 brain scans, picked from the top 1% of the incoming class
 
-My first full-time role in **forward deployed, AI, software or data engineering**, after I graduate in June 2027.
+**Also:** Netflix X Formation Fellow · Break Through Tech AI/ML Fellow · Goldman Sachs X RTC SWE bootcamp
 
-## 🔬 research: DirtyBench
+👉 [**see the full portfolio**](https://hitashikalra.github.io) or [**say hi**](mailto:hitashikalrawork@gmail.com)
 
-```
-clean warehouse   ████████████████████████████████████  87.5 to 95% right
-messy warehouse   ▏                                      0.9% right
-```
+</details>
 
-Most agents were wrong with no warning at all, which is a little terrifying.
+<details>
+<summary><b>🧑‍💻 I'm an engineer</b> &nbsp;·&nbsp; <i>show me the code</i></summary>
+<br>
 
-## 🛠️ things I've built
+| | project | what it does | stack |
+| :-: | --- | --- | --- |
+| 🔥 | [**tokenscope**](https://github.com/hitashikalra/tokenscope) | tells you why you hit your Claude Code limit at 3pm. usually a file re-read nine times. try `npx tokenscope` | TypeScript · Node.js |
+| 🎫 | [**Triage**](https://github.com/hitashikalra/triage-support-agent) | support ticket agent that drafts replies and refuses to send until a human says yes | Python · MCP · Salesforce |
+| 📜 | [**Clause**](https://github.com/hitashikalra/clause-contract-rag) | contract Q&A that cites the exact clause instead of making things up | FastAPI · Bedrock · RAG |
+| ⚡ | [**Mini JIT kernel fusion**](https://github.com/hitashikalra/mini-jit-kernel-fusion) | tiny compiler that squishes pointwise PyTorch ops into one Triton kernel | PyTorch FX · Triton |
+| 🧮 | [**Paged flash attention**](https://github.com/hitashikalra/paged-flash-attention) | decode-time attention over a paged KV cache, no giant score matrix | Triton · PyTorch |
+| 🟩 | [**Tiled CUDA GEMM**](https://github.com/hitashikalra/tiled-cuda-gemm) | hand-rolled FP16 matmul with tiling and register blocking | CUDA C++ |
+| 🇫🇮 | [**Finnish learning analytics**](https://github.com/hitashikalra/finnish-learning-analytics) | my Anki history as a pipeline, to find which Finnish words I keep forgetting | DuckDB · dbt |
+| 🖼️ | [**Art history warehouse**](https://github.com/hitashikalra/art-history-data-warehouse) | the Met's open collection, modeled for nerdy art questions | Snowflake · dbt |
 
-| project | what it does | stack |
-| --- | --- | --- |
-| [**tokenscope**](https://github.com/hitashikalra/tokenscope) | finds the habits burning your Claude Code tokens, with a fix for each | TypeScript · Node.js |
-| [**Triage**](https://github.com/hitashikalra/triage-support-agent) | support ticket agent that drafts replies and only sends after a human approves | Python · MCP · Salesforce |
-| [**Clause**](https://github.com/hitashikalra/clause-contract-rag) | contract Q&A that cites the exact clause instead of making things up | FastAPI · Bedrock · RAG |
-| [**Mini JIT kernel fusion**](https://github.com/hitashikalra/mini-jit-kernel-fusion) | tiny compiler that fuses pointwise PyTorch ops into one Triton kernel | PyTorch FX · Triton |
-| [**Paged flash attention**](https://github.com/hitashikalra/paged-flash-attention) | decode-time attention kernel over a paged KV cache | Triton · PyTorch |
-| [**Tiled CUDA GEMM**](https://github.com/hitashikalra/tiled-cuda-gemm) | FP16 matmul with shared-memory tiling and register blocking | CUDA C++ |
-| [**Finnish learning analytics**](https://github.com/hitashikalra/finnish-learning-analytics) | my Anki history as a pipeline, to find which Finnish words I keep forgetting | DuckDB · dbt |
-| [**Art history warehouse**](https://github.com/hitashikalra/art-history-data-warehouse) | the Met's open collection, modeled for nerdy art questions | Snowflake · dbt |
+</details>
 
-## 🧰 toolkit
+<details>
+<summary><b>🔬 I'm a researcher</b> &nbsp;·&nbsp; <i>what's DirtyBench?</i></summary>
+<br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Triton](https://img.shields.io/badge/Triton-222222?style=flat-square)
-![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+<img src="assets/dirtybench.svg" width="100%" alt="DirtyBench results"/>
+
+Everyone is plugging AI agents into data warehouses. Real warehouses are messy: duplicate rows, nulls, stale tables, columns that lie about what's in them. **DirtyBench** hands agents that mess and watches what happens. Spoiler: nothing good, and most of them don't notice.
+
+</details>
+
+<details>
+<summary><b>🌀 I'm just vibing</b> &nbsp;·&nbsp; <i>tell me something fun</i></summary>
+<br>
+
+- 🏔️ I grew up in **Kangra**, a tiny village in the Himalayas, and yes, one of my repos streams its weather
+- 🗣️ I speak **7 languages**. Finnish is the newest, so: **hei!**
+- 🖍️ off the keyboard, I make **oil pastel paintings**
+- 🫶 I'm a Women in Computing peer mentor, because someone did it for me first
+- 🐛 favorite bug class: AI agents that are confidently wrong
+
+</details>
+
+## 🧰 inventory
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,bash,pytorch,tensorflow,sklearn,fastapi,nodejs,react,postgres,kafka,aws,docker,linux,git,githubactions,grafana&perline=10" alt="skills"/>
+</p>
+
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Triton](https://img.shields.io/badge/Triton-222222?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-5B4B8A?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-C9B6F2?style=flat-square)
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-<sub>AWS Certified Cloud Practitioner · Databricks Certified Data Engineer Associate</sub>
-
-## 🌀 off the keyboard
-
-- 🖍️ I make oil pastel paintings
-- 🎟️ Netflix X Formation Fellow · Break Through Tech AI/ML Fellow · Goldman Sachs X RTC SWE bootcamp
-- 🫶 Women in Computing peer mentor, because someone did it for me first
+<sub>🏅 AWS Certified Cloud Practitioner · Databricks Certified Data Engineer Associate</sub>
 
 ---
 
 <div align="center">
 
-**say hi in any of the seven** 👇
+**say hi in any of the seven languages** 👇
 
-[![Portfolio](https://img.shields.io/badge/portfolio-visit-A06CD5?style=for-the-badge&logo=githubpages&logoColor=white)](https://hitashikalra.github.io)
+[![Portfolio](https://img.shields.io/badge/portfolio-pick_a_container-1F93F2?style=for-the-badge&logo=githubpages&logoColor=white)](https://hitashikalra.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hitashikalra/)
 [![Email](https://img.shields.io/badge/email-say_hi-E5322D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hitashikalrawork@gmail.com)
+
+<sub>built at 2am, obviously ✦</sub>
 
 </div>

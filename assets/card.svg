@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430">
+  <defs>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .bar{transform-box:fill-box;transform-origin:left;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}
+      .b2{animation-delay:.2s}.b3{animation-delay:.4s}.b4{animation-delay:.6s}.b5{animation-delay:.8s}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .shine{animation:shine 4s ease-in-out infinite}
+      @keyframes shine{0%,100%{opacity:.0}50%{opacity:.35}}
+    </style>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4B8C4"/><stop offset=".35" stop-color="#C9B6F2"/><stop offset=".7" stop-color="#B8E3CF"/><stop offset="1" stop-color="#F7DE8A"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="812" height="422" rx="26" fill="url(#holo)"/>
+  <rect x="4" y="4" width="812" height="422" rx="26" fill="#fff" class="shine"/>
+  <rect x="20" y="20" width="780" height="390" rx="18" fill="#1E1B2E"/>
+  <text class="m" x="44" y="58" font-size="14" fill="#C9B6F2" letter-spacing="3">PLAYER CARD · NO. 001</text>
+  <text class="t" x="44" y="100" font-size="38" font-weight="800" fill="#fff">Hitashi Kalra</text>
+  <text class="m" x="44" y="128" font-size="15" fill="#B8E3CF">class: data wizard / kernel goblin · level 5 (final year)</text>
+  <text class="m" x="776" y="58" font-size="14" fill="#F7DE8A" text-anchor="end">HP ∞  ✦ RARE</text>
+
+  <g class="t" font-size="15" fill="#E8E4F5">
+    <text x="44" y="178">AI and LLM systems</text>
+    <rect x="260" y="166" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar" x="260" y="166" width="276" height="14" rx="7" fill="#F4B8C4"/>
+    <text x="44" y="212">data pipelines</text>
+    <rect x="260" y="200" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar b2" x="260" y="200" width="285" height="14" rx="7" fill="#B8E3CF"/>
+    <text x="44" y="246">GPU kernels</text>
+    <rect x="260" y="234" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar b3" x="260" y="234" width="210" height="14" rx="7" fill="#C9B6F2"/>
+    <text x="44" y="280">languages spoken</text>
+    <rect x="260" y="268" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar b4" x="260" y="268" width="300" height="14" rx="7" fill="#F7DE8A"/>
+    <text x="44" y="314">tolerance for messy data</text>
+    <rect x="260" y="302" width="300" height="14" rx="7" fill="#2E2A44"/><rect class="bar b5" x="260" y="302" width="6" height="14" rx="3" fill="#FF7A6E"/>
+  </g>
+  <g class="m" font-size="13" fill="#9C96B8">
+    <text x="572" y="178">94</text><text x="572" y="212">97</text><text x="572" y="246">70 ↑</text><text x="572" y="280">7 / 7</text><text x="572" y="314">0</text>
+  </g>
+
+  <g transform="translate(620 156)">
+    <rect width="156" height="170" rx="14" fill="#2E2A44"/>
+    <text class="m" x="78" y="28" font-size="11" fill="#C9B6F2" text-anchor="middle" letter-spacing="2">LOOT</text>
+    <g class="t" font-size="13" fill="#fff" text-anchor="middle">
+      <text x="78" y="58">3,000+ contracts</text>
+      <text x="78" y="78" fill="#9C96B8" font-size="11">read by a robot</text>
+      <text x="78" y="106">6.5M+ records</text>
+      <text x="78" y="126" fill="#9C96B8" font-size="11">migrated across 2 jobs</text>
+      <text x="78" y="152">18 repos</text>
+    </g>
+  </g>
+
+  <line x1="44" y1="348" x2="776" y2="348" stroke="#2E2A44"/>
+  <text class="m" x="44" y="376" font-size="14" fill="#F7DE8A">⚡ special move:</text>
+  <text class="t" x="180" y="376" font-size="15" fill="#fff">find the thing eating your team's week, build it away</text>
+  <text class="m" x="44" y="398" font-size="14" fill="#FF7A6E">☠ weakness:</text>
+  <text class="t" x="180" y="398" font-size="15" fill="#fff">a CSV with three different date formats</text>
+</svg>
