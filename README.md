@@ -30,12 +30,12 @@
 
 ### `~/experience`
 
-```
-InterDigital      GPT-4 tool over 3,000+ contract PDFs, Airflow for a 4.5M-record migration
-Portnoff Law      2M+ legal records into PostgreSQL, attorney QA from 15 hrs/week to 3
-JSW               RAG over 3,700+ contracts, 35% more accurate, 47% faster
-Drexel STAR       ML research on 1,500 brain scans
-```
+| where | what I did |
+| --- | --- |
+| **InterDigital** | I built the Airflow pipelines behind a 4.5M-record migration and a GPT-4 tool that pulled the terms out of 3,000+ contract PDFs for the legal team. |
+| **Portnoff Law** | I moved 2M+ legal records into PostgreSQL and built a checker with the attorneys that cut their QA from 15 hours a week to 3. |
+| **JSW** | I built a RAG system for the legal team, using Llama and Pinecone on AWS, that searches 3,700+ contracts and pulls the right clause in real time. Query accuracy went up 35%, and I cut the FastAPI backend's latency by 47%. |
+| **Drexel STAR Scholar** | Picked from the top 1% of Drexel's incoming class to do ML research with Dr. Yusuf. I built a Python pipeline that cleaned 1,500 brain scans and pulled out 30+ connectivity features, then trained an SVM that predicted sex from them with 72% accuracy. It also cut manual processing time by 49%. |
 
 ### `~/stack`
 
