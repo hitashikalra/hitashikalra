@@ -1,6 +1,7 @@
 """Refresh the "Lately" list in README.md from recent commits on public repos."""
-import json, os, re, sys, urllib.request
+import json, os, re, sys, urllib.error, urllib.request
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 USER, SHOW = "hitashikalra", 5
 SKIP = {USER}  # the profile repo itself
@@ -15,14 +16,20 @@ def get(path):
 
 rows = []
 for repo in get(f"/users/{USER}/repos?type=owner&sort=pushed&per_page=30"):
-    if repo["fork"] or repo["archived"] or repo["private"] or repo["name"] in SKIP or not repo["size"]:
+    if repo["fork"] or repo["archived"] or repo["private"] or repo["name"] in SKIP:
         continue
-    for c in get(f"/repos/{USER}/{repo['name']}/commits?per_page=10"):
+    try:
+        commits = get(f"/repos/{USER}/{repo['name']}/commits?per_page=10")
+    except urllib.error.HTTPError as e:
+        if e.code == 409:  # empty repo
+            continue
+        raise
+    for c in commits:
         login = (c.get("author") or {}).get("login", "")
         text = c["commit"]["message"].splitlines()[0].strip()
         if login != USER or text.startswith("Merge "):
             continue
-        day = datetime.fromisoformat(c["commit"]["author"]["date"].replace("Z", "+00:00"))
+        day = datetime.fromisoformat(c["commit"]["author"]["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
         text = text if len(text) <= 80 else text[:77].rstrip() + "..."
         text = re.sub(r"([\\`*_<>\[\]|@#])", r"\\\1", text)
         rows.append((day, f"- {day:%b} {day.day}: [{repo['name']}]({repo['html_url']}), {text}"))
