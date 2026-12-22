@@ -1,0 +1,25 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "23 11 * * *" # every day, early morning in Philadelphia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/lately.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save if something changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "hitashikalra"
+          git config user.email "133826452+hitashikalra@users.noreply.github.com"
+          git commit -am "Refresh profile"
+          git push

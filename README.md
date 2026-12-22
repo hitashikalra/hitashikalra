@@ -8,6 +8,7 @@
 
 | repo | what it does | stack |
 | --- | --- | --- |
+| [thinfile](https://github.com/hitashikalra/thinfile) | turns any file into markdown so AI tools burn fewer tokens. [try it](https://hitashikalra.github.io/thinfile/) | JavaScript, PDF.js, OCR |
 | [tokenscope](https://github.com/hitashikalra/tokenscope) | tells you why you hit your Claude Code limit at 3pm, with a fix for each habit. `npx tokenscope` | TypeScript, Node.js |
 | [triage](https://github.com/hitashikalra/triage-support-agent) | support ticket agent that drafts replies and won't send until a human approves | Python, MCP, Salesforce |
 | [clause](https://github.com/hitashikalra/clause-contract-rag) | contract Q&A that cites the exact clause instead of making things up | FastAPI, Bedrock, RAG |
@@ -16,6 +17,16 @@
 | [tiled-cuda-gemm](https://github.com/hitashikalra/tiled-cuda-gemm) | FP16 matmul with shared-memory tiling and register blocking | CUDA C++ |
 | [finnish-learning-analytics](https://github.com/hitashikalra/finnish-learning-analytics) | my Anki history as a pipeline, to find which Finnish words I keep forgetting | DuckDB, dbt |
 | [art-history-data-warehouse](https://github.com/hitashikalra/art-history-data-warehouse) | the Met's open collection, modeled for nerdy art questions | Snowflake, dbt |
+
+### `~/lately`
+
+<!-- lately:start -->
+- Dec 22: [thinfile](https://github.com/hitashikalra/thinfile), Add link to the live site
+- Dec 15: [dirtybench](https://github.com/hitashikalra/dirtybench), Add citation metadata for DirtyBench
+- Dec 12: [tokenscope](https://github.com/hitashikalra/tokenscope), Build on install so npx from GitHub works
+- Dec 10: [triage-support-agent](https://github.com/hitashikalra/triage-support-agent), Add Triage MCP server, integrations, tests, and docs
+- Dec 10: [clause-contract-rag](https://github.com/hitashikalra/clause-contract-rag), Add Clause API, retrieval, evaluation, tests, and docs
+<!-- lately:end -->
 
 ### `~/experience`
 
