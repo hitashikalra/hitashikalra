@@ -21,11 +21,11 @@
 ### `~/lately`
 
 <!-- lately:start -->
+- Dec 30: [dirtybench](https://github.com/hitashikalra/dirtybench), Add complete DirtyBench benchmark implementation and artifacts
+- Dec 30: [relay-llm-inference-server](https://github.com/hitashikalra/relay-llm-inference-server), test(model): use safetensors tiny GPT-2 checkpoint
+- Dec 30: [strata-tpch-query-engine](https://github.com/hitashikalra/strata-tpch-query-engine), fix(validation): join TPC-H part table on p\_partkey
 - Dec 22: [thinfile](https://github.com/hitashikalra/thinfile), Add link to the live site
-- Dec 15: [dirtybench](https://github.com/hitashikalra/dirtybench), Add citation metadata for DirtyBench
 - Dec 13: [hitashikalra.github.io](https://github.com/hitashikalra/hitashikalra.github.io), Portfolio website
-- Dec 12: [tokenscope](https://github.com/hitashikalra/tokenscope), Build on install so npx from GitHub works
-- Dec 10: [triage-support-agent](https://github.com/hitashikalra/triage-support-agent), Add Triage MCP server, integrations, tests, and docs
 <!-- lately:end -->
 
 ### `~/experience`
